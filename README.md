@@ -19,7 +19,18 @@ React + Vite + JavaScript로 만든 모바일 친화적 독서 공유 화면입�
 
 - 로컬 MVP 동작 완료
 - Open Library 검색 API 동작 완료
-- GitHub push 준비 중
+- GitHub push 완료
+- Vercel preview 배포 완료
+
+## 배포 주소
+
+- Preview: [https://book1-p5u95i7l6-bong05.vercel.app](https://book1-p5u95i7l6-bong05.vercel.app)
+- GitHub repo: [https://github.com/bong0505/book1](https://github.com/bong0505/book1)
+
+## Vercel 배포 방법
+
+이 프로젝트는 GitHub 저장소에 연결된 Vercel 프로젝트에서 `preview` 브랜치를 푸시한 뒤 preview 배포를 만들었습니다.
+production 배포는 아직 진행하지 않았습니다.
 
 ## 파일 안내
 

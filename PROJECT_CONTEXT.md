@@ -24,4 +24,16 @@ Build a local-first reading community MVP with React + Vite + JavaScript.
 
 - MVP works locally.
 - Open Library search works.
-- GitHub publication is being prepared.
+- GitHub publication is complete.
+- Vercel preview deployment is available at:
+  - https://book1-p5u95i7l6-bong05.vercel.app
+
+## Public URL
+
+- Preview URL: https://book1-p5u95i7l6-bong05.vercel.app
+
+## Deployment Notes
+
+- Vercel is connected to the GitHub repository.
+- Preview deployment was created from the `preview` branch.
+- Production deployment has not been requested yet.
